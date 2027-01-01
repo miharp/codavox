@@ -67,7 +67,7 @@ jobs:
       # golangci-lint itself is pinned rather than tracking latest, so a new
       # release cannot break CI on an unrelated pull request. Note that is the
       # linter's version below, not the action's.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.12.2
 
